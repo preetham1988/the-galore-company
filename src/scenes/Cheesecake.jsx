@@ -5,7 +5,7 @@ import { ease, lerp, span, useScene } from '../lib/motion.js';
 const COOL = [253, 243, 208];
 const HOT = [226, 140, 48];
 
-// Scroll is the oven: colour creeps in from the edges until the top is burnished.
+// Scroll is the oven: color creeps in from the edges until the top is burnished.
 export default function Cheesecake() {
   const stage = useRef(null);
   const pale = useRef(null);

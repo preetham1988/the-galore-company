@@ -4,7 +4,7 @@ import { clamp, ease, lerp, useScene } from '../lib/motion.js';
 
 const N = showpieces.length;
 
-// Cakes ride a turntable. Scroll turns it, and the room takes each cake's colour.
+// Cakes ride a turntable. Scroll turns it, and the room takes each cake's color.
 export default function Turntable() {
   const stage = useRef(null);
   const cakes = useRef([]);
