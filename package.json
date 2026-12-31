@@ -1,0 +1,22 @@
+{
+  "name": "the-galore-company",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "physics": "cd physics && cargo test && cargo build --release --target wasm32-unknown-unknown && cp target/wasm32-unknown-unknown/release/galore_physics.wasm ../src/lib/physics.wasm"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.1",
+    "@fontsource/abril-fatface": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}

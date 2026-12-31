@@ -1,0 +1,4 @@
+node_modules
+dist
+physics/target
+.DS_Store
