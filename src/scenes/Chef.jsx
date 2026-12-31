@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { asset, reviews } from '../content.js';
 import { lerp, span, useScene } from '../lib/motion.js';
 
-const PLEDGE = 'Every cake begins the same way: organic ingredients, a clean bowl, and a chef who cares how it looks as much as how it tastes.'.split(' ');
+const PLEDGE = 'Organic eggs. Organic butter. Fair trade cocoa. And less sugar, so you can taste every one of them.'.split(' ');
 
 export function Organic() {
   const words = useRef([]);
@@ -30,8 +30,8 @@ export function Chef() {
       <figure><img ref={img} src={asset('img/photo-chef.webp')} loading="lazy" alt="The chef smiling behind trays of individual tiramisu cups" /></figure>
       <div>
         <h2>One chef. Her hands on everything.</h2>
-        <p>She bakes, pipes and places every last petal herself, with an eye for colour that shows in each finished cake.</p>
-        <p>She works only with organic ingredients, and every cake on this page is her own.</p>
+        <p>She bakes, pipes and places every last petal herself, with an eye for color that shows in each finished cake.</p>
+        <p>She bakes in small batches with organic ingredients, and every cake on this page is her own.</p>
         <a className="pill" href="#order">Ask her to make yours</a>
       </div>
     </section>

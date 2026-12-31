@@ -1,4 +1,4 @@
-# The Galore Company
+# The ‘Galore Company
 
 Website for The Galore Company, a cake and dessert bakery. React and Vite, with
 a small Rust physics module (compiled to WebAssembly) for the sprinkles and cocoa.

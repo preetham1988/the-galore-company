@@ -59,7 +59,7 @@ export default function Autumn() {
         ))}
         <div className="autumn-copy" ref={copy}>
           <h2>Every leaf, placed by hand.</h2>
-          <p>Leaves and pumpkins are shaped one by one in autumn colours, then set around the cake with sticks of cinnamon.</p>
+          <p>Leaves and pumpkins are shaped one by one in fall colors, then set around the cake with sticks of cinnamon.</p>
         </div>
       </div>
     </section>

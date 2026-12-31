@@ -4,7 +4,7 @@ import { Frames } from '../lib/Frames.jsx';
 
 const LINES = [
   ['First, the crumb coat.', 'A thin layer that seals the sponge.'],
-  ['Then the colour.', 'Piped on in rings, from the board up.'],
+  ['Then the color.', 'Piped on in rings, from the board up.'],
   ['One turn at a time.', 'A turntable, a piping bag and a steady hand.'],
 ];
 

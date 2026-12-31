@@ -22,11 +22,11 @@ export default function Hero() {
     <section id="top" className="scene hero" ref={scene} style={{ '--len': 1.9 }}>
       <div className="stage">
         <div className="disc" ref={disc} />
-        <div className="word" ref={word} aria-hidden="true"><span>Galore</span></div>
+        <div className="word" ref={word} aria-hidden="true"><span><i>‘</i>Galore</span></div>
         <img ref={cake} className="hero-cake" src={asset('img/cake-floral.webp')} width="1200" height="1058" alt="Two-tier pink cake with roses, pearls and gold-edged butterflies" />
         <Sprinkles obstacle={cake} />
         <div className="hero-copy" ref={copy}>
-          <h1>Cakes and desserts, made by hand.</h1>
+          <h1>Custom cakes and desserts, made by hand in Dallas–Fort Worth.</h1>
           <p>
             <a className="pill" href="#order">Order a cake</a>
             <a className="pill ghost" href="#cakes">See the cakes</a>
